@@ -1,0 +1,66 @@
+# AdvancedChatv2 — Chat Filter Configuration
+# Add any words or phrases you want to block in public chat.
+# Matching is case-insensitive and checks if the word appears ANYWHERE in the message.
+#
+# blocked-extensions:  domains like .com, .net etc. are matched as part of a URL (e.g. "buy.net")
+# blocked-words:       any substring match (e.g. "discord.gg" catches "discord.gg/invite123")
+
+# ─── Blocked plain words / phrases ────────────────────────────────────────────
+blocked-words:
+  # Discord invites
+  - "discord.gg"
+  - "discord.com/invite"
+
+  # Common advertising phrases
+  - "buy now"
+  - "free ranks"
+  - "free rank"
+  - "free items"
+  - "free money"
+  - "cheap ranks"
+  - "best server"
+  - "join my server"
+  - "join our server"
+  - "check out my server"
+  - "vote for"
+  - "click here"
+  - "go to"
+  - "visit us"
+  - "advertise"
+  - "promotion"
+  - "promo code"
+  - "coupon"
+
+  # Social / referral spam
+  - "youtube.com"
+  - "youtu.be"
+  - "twitch.tv"
+  - "tiktok.com"
+  - "instagram.com"
+  - "facebook.com"
+  - "twitter.com"
+  - "t.me"
+
+# ─── Blocked domain extensions ────────────────────────────────────────────────
+# These are matched as part of a domain/URL (e.g. something.com, play.net)
+# Include the leading dot.
+blocked-extensions:
+  - ".com"
+  - ".net"
+  - ".org"
+  - ".fun"
+  - ".xyz"
+  - ".gg"
+  - ".io"
+  - ".me"
+  - ".tk"
+  - ".ml"
+  - ".cf"
+  - ".ga"
+  - ".store"
+  - ".online"
+  - ".site"
+  - ".club"
+  - ".info"
+  - ".biz"
+  - ".co"

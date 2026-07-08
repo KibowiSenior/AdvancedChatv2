@@ -1,0 +1,45 @@
+# AdvancedChatv2 — Main Configuration
+# All colour codes use & as prefix (e.g. &a = green, &c = red, &e = yellow, &f = white)
+
+messages:
+  # Shown when a non-player runs a player-only command
+  players-only: "&cOnly players can use this command."
+
+  # Shown when a player lacks permission
+  no-permission: "&cYou do not have permission to use this command."
+
+  # /chattoggle — chat is now OFF
+  chat-disabled: "&aChat has been &cdisabled&a. You will no longer see public chat. Use &f/chattoggle &ato re-enable."
+
+  # /chattoggle — chat is now ON
+  chat-enabled: "&aChat has been &aenabled&a. You can now see public chat again."
+
+  # /ignore — usage hint
+  ignore-usage: "&eUsage: &f/ignore <player>"
+
+  # /ignore — player not found
+  player-not-found: "&cPlayer &f{player} &cwas not found or has never joined."
+
+  # /ignore — cannot ignore self
+  ignore-self: "&cYou cannot ignore yourself."
+
+  # /ignore — now ignoring
+  now-ignoring: "&aYou are now ignoring &f{player}&a. Their messages will be hidden from you."
+
+  # /ignore — no longer ignoring
+  no-longer-ignoring: "&aYou are no longer ignoring &f{player}&a. You can see their messages again."
+
+  # /ignorelist — no one ignored
+  ignorelist-empty: "&eYou are not ignoring anyone. Use &f/ignore <player> &eto ignore someone."
+
+  # /ignorelist — header  ({size} = number of ignored players)
+  ignorelist-header: "&8&m----&r &eIgnored Players &7({size}) &8&m----"
+
+  # /ignorelist — one line per ignored player  ({player} = name)
+  ignorelist-entry: "&7- &f{player}"
+
+  # /ignorelist — footer
+  ignorelist-footer: "&8&m----&r &7Use &f/ignore <player> &7to unignore &8&m----"
+
+  # Chat filter — message blocked
+  filter-blocked: "&cYour message was blocked because it contains advertising or restricted content. Please keep chat clean!"

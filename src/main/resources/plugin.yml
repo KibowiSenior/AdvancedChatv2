@@ -1,0 +1,34 @@
+name: AdvancedChatv2
+version: 1.0.0
+main: com.spy.advancedchatv2.AdvancedChatv2
+api-version: 1.13
+description: Advanced chat plugin — toggle, ignore, and ad-filter
+author: Spy
+
+commands:
+  chattoggle:
+    description: Toggle your chat visibility on/off
+    usage: /chattoggle
+    permission: advancedchat.toggle
+    aliases: [ctoggle, tc]
+  ignore:
+    description: Ignore or un-ignore a player's chat messages
+    usage: /ignore <player>
+    permission: advancedchat.ignore
+    aliases: [unignore]
+  ignorelist:
+    description: Show all players you are currently ignoring
+    usage: /ignorelist
+    permission: advancedchat.ignore
+    aliases: [ilist, ignoredlist]
+
+permissions:
+  advancedchat.toggle:
+    description: Allows use of /chattoggle
+    default: true
+  advancedchat.ignore:
+    description: Allows use of /ignore
+    default: true
+  advancedchat.bypass.filter:
+    description: Bypass the chat ad-filter (staff only)
+    default: op
